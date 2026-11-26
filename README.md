@@ -1,4 +1,4 @@
-# Calculator
+# Calculator-2
 Ex.No:06 JavaScript Calculator
 Date:
 AIM
